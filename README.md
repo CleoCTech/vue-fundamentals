@@ -36,3 +36,30 @@ npm run dev
 ```sh
 npm run build
 ```
+
+
+# How Vue Works
+
+Traditional JavaScript:
+  1. Get the element: document.getElementById('price')
+  2. Change data: price = 60
+  3. Manually update DOM: element.textContent = price
+  4. Repeat for every change...
+
+Vue.js:
+  1. Declare data: const price = ref(60)
+  2. Write template: <p>{{ price }}</p>
+  3. Change data: price.value = 75
+  4. Done. The page updates automatically.
+
+
+  `<input id="price" type="text" >`
+
+```
+  <script>
+  const price = document.getElementById('price')
+  price = 60;
+   element.textContent = price
+  </script>
+
+```  
