@@ -63,3 +63,10 @@ Vue.js:
   </script>
 
 ```  
+
+onBeforeMount()  → Before the component renders (rare)
+onMounted()      → After the component renders (MOST COMMON — fetch data here)
+onBeforeUpdate() → Before the DOM updates (rare)
+onUpdated()      → After the DOM updates (rare)
+onBeforeUnmount()→ Before the component is removed (clean up)
+onUnmounted()    → After the component is removed (clean up)
